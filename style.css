@@ -288,7 +288,7 @@ main {
 
 .hero-image img {
     width: 280px;
-    height: 280px;
+    height: 373px;
     object-fit: cover;
     border-radius: 4px;
     border: 1px solid var(--line);
@@ -349,6 +349,19 @@ section > p {
 
 .text-center form {
     text-align: left;
+}
+
+.hobby-photo-image {
+    aspect-ratio: 4 / 3;
+}
+
+.scouting-photo-placeholder {
+    border: 1px dashed var(--teal);
+}
+
+.hobby-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    justify-content: center;
 }
 
 
@@ -604,12 +617,28 @@ section > p {
     object-fit: contain;
 }
 
+.certificate-image {
+    aspect-ratio: 4 / 3;
+}
+
 .artwork-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
     border: 1px solid var(--line);
+}
+
+.certificate-image img {
+    object-fit: contain;
+}
+
+.certificate-photo-placeholder {
+    border: 1px dashed var(--teal);
+}
+
+.certificate-image-rotated img {
+    transform: rotate(180deg);
 }
 
 
@@ -743,7 +772,7 @@ footer p {
 
     .hero-image img {
         width: 220px;
-        height: 220px;
+        height: 293px;
     }
 
     .skills-list {
